@@ -1,0 +1,73 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+header {
+    background: #222;
+    padding: 15px;
+    color: white;
+    text-align: center;
+}
+
+nav a {
+    color: #ffd700;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.puppy-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.puppy-card {
+    background: white;
+    width: 230px;
+    margin: 15px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.puppy-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.details-btn {
+    display: block;
+    background: #222;
+    color: white;
+    padding: 8px;
+    text-align: center;
+    margin-top: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.contact-form {
+    width: 400px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 12px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.contact-form button {
+    background: #222;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

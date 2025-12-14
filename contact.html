@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Contact Us</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="puppies.html">Available Puppies</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="contact-form">
+    <h2>Send us a message</h2>
+    <form id="puppyForm">
+        <label>Name:</label>
+        <input type="text" name="user_name" required>
+
+        <label>Email:</label>
+        <input type="email" name="user_email" required>
+
+        <label>Phone:</label>
+        <input type="text" name="user_phone" required>
+
+        <label>Puppy Interested:</label>
+        <input type="text" name="user_puppy">
+
+        <label>Message:</label>
+        <textarea name="user_message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script src="script.js"></script>
+
+<footer>
+    <p>Phone: <strong>+1 773 903 0384</strong> | Email: <strong>williamtammy4044@gmail.com</strong></p>
+</footer>
+
+</body>
+</html>
